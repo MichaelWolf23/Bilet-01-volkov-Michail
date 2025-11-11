@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Volkov 01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9ee4262b7a8b8728a9154cbf09cf4e57bc87f2d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e375b2fe99345de7fad01a2b1d08ba815f868194")]
 [assembly: System.Reflection.AssemblyProductAttribute("Volkov 01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Volkov 01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
